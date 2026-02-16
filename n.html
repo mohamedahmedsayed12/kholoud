@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Love Songs</title>
+    <link rel="stylesheet" href="m.css">
+</head>
+<body>
+
+<div class="music-box">
+    <h1>انا اسف ي روح قلبي  حقك عليا</h1>
+    <h2>Choose a Song 💕</h2>
+
+    <button onclick="playSong('انا منغيرك بهاء سلطان.mp3')">frist Song</button>
+    <button onclick="playSong('Habibi Da - Amr Gaber _ عمرو جابر - حبيبي دا (كله قالي اشمعنا هو)(MP3_160K).mp3')">second Song</button>
+    <button onclick="playSong('TUL8TE - El Hob Gany I تووليت - الحب جاني(MP3_160K).mp3')">thire Song</button>
+    <button onclick="playSong('14-Maktooba.Leek-Ealisa-MaTb3aa.Com.mp3')">four Song</button>
+    <button onclick="playSong('Koul Waad(MP3_160K).mp3')">five Song</button>
+    <button onclick="playSong('Amr Diab - Ganb Habiby (Official Lyric Video) _ (عمرو دياب - جنب حبيبي (كلمات(MP3_160K).mp3')">sex Song</button>
+    <button onclick="playSong('Pousi - Abia El Donia  _  بوســي - ابيع الدنيا(MP3_160K).mp3')">seven Song</button>
+    <button onclick="playSong('الأغنية الرائعة _ حبيبي خسارة _ للنجم محمد سعد من فيلم اللي بالي بالك 🎤❤️(MP3_160K).mp3')">eight Song</button>
+    <button onclick="playSong('عبد الباسط حمودة - الجو هادي _ Abd El Basset Hamouda - El Gaw Hady(M4A_128K).m4a')">nine Song</button>
+    <button onclick="playSong('Amr Gaber - Edek Fe Edy _ عمرو جابر - ايدك في ايدي (اسهر ليالي وانا لا ابالي)(MP3_160K).mp3')">ten Song</button>
+   
+    
+
+
+    <audio id="player" controls>
+       
+    </audio>
+</div>
+
+<script>
+function playSong(song) {
+    const player = document.getElementById("player");
+    player.src = song;
+    player.play();
+}
+</script>
+
+</body>
+</html>
